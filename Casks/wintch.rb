@@ -1,6 +1,6 @@
 cask "wintch" do
-  version "0.5.4"
-  sha256 "af2164c720f02d3c8d41f4f0843a152d4565e884fdbf6508ce838e84e73025e8"
+  version "0.5.5"
+  sha256 "12224f7d871b4d47e01be7f285fb9b83ae816a57d23c0944097bf87b393ad73d"
   url "https://github.com/sawarame/Wintch/releases/download/v#{version}/Wintch-v#{version}.zip"
   name "Wintch"
   desc "Simple and lightweight window switcher for macOS"
