@@ -1,6 +1,6 @@
 cask "ocrft" do
-  version "1.0.0"
-  sha256 "e842d13877f4db14b1f9177458a671b1643abdb9463e5f0b81f303f2555ff764"
+  version "1.0.1"
+  sha256 "a6d3cb18cd4e2e7047e3f2fe3c70667b3c2b9ea3b60412505774c65c0b8b798e"
 
   url "https://github.com/sawarame/OCRft/releases/download/v#{version}/OCRft-v#{version}.zip"
   name "OCRft"
