@@ -1,6 +1,6 @@
 cask "wintch" do
-  version "0.7.1"
-  sha256 "fb38b80010fcf04f90627675c6ac2edf34d43d7f278ac26626a8704b89c51ced"
+  version "0.7.2"
+  sha256 "f27c542d696e6376debb4eb7050dac742eb30f678dfb3f36efcd0248cdae2af9"
   url "https://github.com/sawarame/Wintch/releases/download/v#{version}/Wintch-v#{version}.zip"
   name "Wintch"
   desc "Per-window switcher and search launcher"
